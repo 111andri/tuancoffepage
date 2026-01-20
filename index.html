@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tuan Kopi - Setiap Rasa Punya Tuannya</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-coffee"></i>
+                TUAN KOPI
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#wedding" class="nav-link">Wedding & Event</a></li>
+                <li><a href="https://wa.me/6281275531649" class="btn-cta">
+                    <i class="fab fa-whatsapp"></i> Pesan Sekarang
+                </a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text fade-in-up">
+                <h1>Setiap rasa, punya <br><span class="gradient-text">Tuan-nya.</span></h1>
+                <p>Kopi keliling premium dengan rasa bintang lima. Kami hadir untuk melengkapi momen spesial Anda.</p>
+                <div class="hero-btns">
+                    <a href="#menu" class="btn-primary">
+                        <span>Lihat Menu</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#wedding" class="btn-secondary">
+                        <span>Paket Wedding</span>
+                        <i class="fas fa-heart"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </header>
+
+    <!-- Best Seller Section -->
+    <section class="best-seller">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-icon">⭐</span>
+                Best Seller Off The Week
+            </h2>
+            <div class="seller-grid">
+                <div class="seller-card">
+                    <div class="card-badge">Best Seller</div>
+                    <div class="card-image">
+                        <img src="best.jpeg" alt="Butterscotch Sea Salt">
+                        <div class="card-overlay">
+                            <a href="https://wa.me/6281275531649" class="quick-order">
+                                <i class="fab fa-whatsapp"></i> Pesan Sekarang
+                            </a>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Butterscotch Sea Salt</h3>
+                        <p>Rasa gurih dan manis yang sempurna dalam setiap tegukan.</p>
+                        <div class="card-footer">
+                            <span class="price">Rp 15.000</span>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-icon">☕</span>
+                Daftar Menu
+            </h2>
+            <div class="menu-filter">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="coffee">Kopi</button>
+                <button class="filter-btn" data-filter="signature">Signature</button>
+                <button class="filter-btn" data-filter="non-coffee">Non-Coffee</button>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-item" data-category="coffee">
+                    <div class="menu-icon">☕</div>
+                    <h3>Americano</h3>
+                    <p>Espresso klasik dengan air panas</p>
+                    <span class="price">Rp 8.000</span>
+                    <a href="https://wa.me/6281275531649" class="menu-order-btn">
+                        <i class="fas fa-shopping-cart"></i> Pesan
+                    </a>
+                </div>
+                <div class="menu-item" data-category="coffee">
+                    <div class="menu-icon">🥛</div>
+                    <h3>Kopi Susu</h3>
+                    <p>Perpaduan kopi dan susu creamy</p>
+                    <span class="price">Rp 10.000</span>
+                    <a href="https://wa.me/6281275531649" class="menu-order-btn">
+                        <i class="fas fa-shopping-cart"></i> Pesan
+                    </a>
+                </div>
+                <div class="menu-item best" data-category="signature">
+                    <div class="best-badge">⭐ Best</div>
+                    <div class="menu-icon">🍯</div>
+                    <h3>Signature Tuan (Aren)</h3>
+                    <p>Kopi susu dengan gula aren asli</p>
+                    <span class="price">Rp 12.000</span>
+                    <a href="https://wa.me/6281275531649" class="menu-order-btn">
+                        <i class="fas fa-shopping-cart"></i> Pesan
+                    </a>
+                </div>
+                <div class="menu-item best" data-category="signature">
+                    <div class="best-badge">⭐ Best</div>
+                    <div class="menu-icon">🧈</div>
+                    <h3>Butterscotch Sea Salt</h3>
+                    <p>Manis gurih yang sempurna</p>
+                    <span class="price">Rp 15.000</span>
+                    <a href="https://wa.me/6281275531649" class="menu-order-btn">
+                        <i class="fas fa-shopping-cart"></i> Pesan
+                    </a>
+                </div>
+                <div class="menu-item" data-category="signature">
+                    <div class="menu-icon">🍮</div>
+                    <h3>Salted Caramel</h3>
+                    <p>Karamel dengan sentuhan garam</p>
+                    <span class="price">Rp 13.000</span>
+                    <a href="https://wa.me/6281275531649" class="menu-order-btn">
+                        <i class="fas fa-shopping-cart"></i> Pesan
+                    </a>
+                </div>
+                <div class="menu-item" data-category="non-coffee">
+                    <div class="menu-icon">🍫</div>
+                    <h3>Chocolate</h3>
+                    <p>Cokelat premium yang rich</p>
+                    <span class="price">Rp 12.000</span>
+                    <a href="https://wa.me/6281275531649" class="menu-order-btn">
+                        <i class="fas fa-shopping-cart"></i> Pesan
+                    </a>
+                </div>
+                <div class="menu-item" data-category="non-coffee">
+                    <div class="menu-icon">🍵</div>
+                    <h3>Creamy Matcha</h3>
+                    <p>Matcha Jepang dengan cream</p>
+                    <span class="price">Rp 15.000</span>
+                    <a href="https://wa.me/6281275531649" class="menu-order-btn">
+                        <i class="fas fa-shopping-cart"></i> Pesan
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wedding & Event Section -->
+    <section id="wedding" class="event-section">
+        <div class="container">
+            <div class="event-container">
+                <div class="event-text">
+                    <h2>Wedding & Event <br><span class="gradient-text">Package</span></h2>
+                    <p class="event-subtitle">Sempurnakan momen spesial Anda dengan kopi premium kami</p>
+                    <ul class="event-features">
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <strong>Minimal pembelian 200 Cup</strong>
+                                <span>Harga spesial untuk event</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <strong>Cup size 12 oz</strong>
+                                <span>Ukuran pas untuk setiap tamu</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <strong>Free custom sticker cup</strong>
+                                <span>Personalisasi dengan nama Anda</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <strong>Bisa mix maksimal 2 varian</strong>
+                                <span>Pilihan rasa untuk semua selera</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <strong>Pembelian banyak by request</strong>
+                                <span>Fleksibel sesuai kebutuhan</span>
+                            </div>
+                        </li>
+                    </ul>
+                    <a href="https://wa.me/6281275531649" class="btn-event">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>Konsultasi Acara</span>
+                    </a>
+                </div>
+                <div class="event-image">
+                    <div class="image-wrapper">
+                        <img src="paket.jpeg" alt="Wedding Package">
+                        <div class="image-badge">
+                            <i class="fas fa-heart"></i>
+                            <span>Paket Spesial</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-coffee"></i>
+                <h3>TUAN KOPI</h3>
+                <p>Setiap rasa, punya Tuan-nya</p>
+            </div>
+            <div class="footer-contact">
+                <h4>Hubungi Kami</h4>
+                <p><i class="fab fa-whatsapp"></i> +62 812-7553-1649</p>
+                <p><i class="fab fa-instagram"></i> @tuankopi.pku</p>
+                <p><i class="fab fa-tiktok"></i> @tuankopi.pku</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Tuan Kopi PKU. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
